@@ -140,7 +140,7 @@
     <p>앱은 핵심 기능 제공을 위해 Android 운영체제의 다음 권한을 요청할 수 있으며, 명시된 목적 외에는 절대 사용하지 않습니다.</p>
     <ul>
       <li><strong>저장소 접근 권한</strong> (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>): 기기 내 폴더에 있는 TXT, EPUB, PDF 문서 파일을 탐색·열기·추가하고 읽기 기록 백업 파일을 저장/불러오기 위해 사용합니다.</li>
-      <li><strong>포그라운드 서비스 및 알림 권한</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>POST_NOTIFICATIONS</code>): 이용자가 설정에서 '백그라운드 상주 유지'를 활성화한 경우, 장시간 독서 중 시스템에 의해 읽기 세션이 종료되지 않도록 상태 표시줄 알림과 함께 세션을 유지하는 데 사용합니다.</li>
+      <li><strong>포그라운드 서비스 및 알림 권한</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>): 이용자가 음성 낭독(TTS) 재생을 시작했을 때, 화면이 꺼지거나 다른 앱을 사용하는 중에도 낭독을 계속 재생하고 상단바 미디어 알림으로 재생·일시정지·중지를 제어하기 위해 사용합니다.</li>
       <li><strong>배터리 최적화 제외 요청</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): 이용자가 직접 설정에서 허용을 선택한 경우에만 백그라운드 읽기 세션 유지를 위해 사용됩니다.</li>
     </ul>
 
@@ -195,7 +195,7 @@
     <p>The Application requests only the permissions required for local document reading and optional reading-session continuity:</p>
     <ul>
       <li><strong>Storage Access</strong> (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>): Used solely to browse user-selected folders, open TXT/EPUB/PDF documents, and save or restore reading progress backup files.</li>
-      <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>POST_NOTIFICATIONS</code>): Used only when you enable "Keep Alive in Background" in app settings to keep active reading sessions from being terminated by the system.</li>
+      <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>): Used strictly when you start Text-to-Speech (TTS) audio reading, allowing continuous background playback and media notification controls (pause/resume/stop).</li>
       <li><strong>Battery Optimization Exemption</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): Requested only if you explicitly choose to grant it in settings for uninterrupted background reading sessions.</li>
     </ul>
 
