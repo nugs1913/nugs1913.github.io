@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>n text viewer — Minimalist TXT, EPUB &amp; PDF Reader</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+      max-width: 820px;
+      margin: 0 auto;
+      line-height: 1.75;
+      padding: 28px 18px 48px;
+      color: #18181b;
+      background-color: #ffffff;
+    }
+    nav.top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      margin-bottom: 24px;
+      background-color: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    nav.top-nav .nav-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    nav.top-nav a {
+      color: #18181b;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.top-nav a:hover {
+      text-decoration: underline;
+    }
+    .meta-box, .card {
+      padding: 16px 18px;
+      margin: 16px 0 24px;
+      background-color: #fafafa;
+      border: 1px solid #e4e4e7;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin-bottom: 8px;
+      color: #09090b;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+      color: #09090b;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #e4e4e7;
+      margin: 40px 0;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 8px 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: #2563eb;
+    }
+    code {
+      background-color: #f4f4f5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .cta-links a {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid #d4d4d8;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #18181b;
+      background-color: #ffffff;
+    }
+    .cta-links a:hover {
+      background-color: #f4f4f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #e4e4e7;
+        background-color: #09090b;
+      }
+      nav.top-nav, .meta-box, .card {
+        background-color: #18181b;
+        border-color: #27272a;
+      }
+      nav.top-nav a, h1, h2 {
+        color: #fafafa;
+      }
+      hr {
+        border-top-color: #27272a;
+      }
+      code {
+        background-color: #27272a;
+        color: #fafafa;
+      }
+      a {
+        color: #60a5fa;
+      }
+      .cta-links a {
+        background-color: #09090b;
+        border-color: #3f3f46;
+        color: #fafafa;
+      }
+      .cta-links a:hover {
+        background-color: #27272a;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Site and language navigation">
+    <div class="nav-group">
+      <a href="#ko">한국어</a>
+      <span>|</span>
+      <a href="#en">English</a>
+    </div>
+    <div class="nav-group">
+      <a href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
+      <span>·</span>
+      <a href="./delete-account.html">데이터 삭제 안내 / Data Deletion</a>
+    </div>
+  </nav>
+
+  <section id="ko" lang="ko">
+    <h1>n text viewer</h1>
+    <p><strong>n text viewer</strong>는 TXT, EPUB, PDF 문서를 깔끔하고 집중도 높게 읽고 들을 수 있도록 설계된 미니멀 로컬 텍스트 뷰어입니다.</p>
+
+    <div class="meta-box">
+      <strong>앱 이름:</strong> n text viewer<br>
+      <strong>패키지명:</strong> <code>com.nugs.ntextviewer</code><br>
+      <strong>개발자 / 지원 문의:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)
+      <div class="cta-links">
+        <a href="./privacy.html">개인정보처리방침 보기</a>
+        <a href="./delete-account.html">계정 연동 해제 및 클라우드 데이터 삭제 안내</a>
+      </div>
+    </div>
+
+    <h2>주요 기능</h2>
+    <ul>
+      <li><strong>TXT · EPUB · PDF 통합 지원:</strong> UTF-8, UTF-16, CP949(EUC-KR) 인코딩 자동 판별 및 EPUB 2/3 목차·내장 스타일 지원</li>
+      <li><strong>오프라인 음성 낭독 (TTS):</strong> 배속 조절, 페이지 완료 시 자동 넘김, 백그라운드 미디어 알림 제어 지원</li>
+      <li><strong>폴더블 · 태블릿 2쪽 펼침 보기:</strong> 글자 크기, 줄 간격, 상하좌우 및 가운데 여백 실시간 조절, 라이트/다크 모드 지원</li>
+      <li><strong>읽던 위치 백업 및 선택형 Google Drive 동기화:</strong> 로컬 JSON 내보내기/불러오기를 기본 제공하며, 연령 확인을 통과한 이용자가 원할 경우 Google Drive 앱 전용 숨김 공간(<code>appDataFolder</code>)에 읽던 위치를 안전하게 백업·동기화할 수 있습니다.</li>
+    </ul>
+
+    <h2>정책 및 고객 지원</h2>
+    <ul>
+      <li><a href="./privacy.html">개인정보처리방침 (Privacy Policy)</a></li>
+      <li><a href="./delete-account.html">Google Drive 클라우드 백업 삭제 및 연동 해제 안내</a></li>
+      <li>문의 이메일: <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h1>n text viewer</h1>
+    <p><strong>n text viewer</strong> is a minimalist, distraction-free local reader for TXT, EPUB, and PDF documents with offline Text-to-Speech (TTS).</p>
+
+    <div class="meta-box">
+      <strong>Application:</strong> n text viewer<br>
+      <strong>Package Name:</strong> <code>com.nugs.ntextviewer</code><br>
+      <strong>Developer / Support:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)
+      <div class="cta-links">
+        <a href="./privacy.html#en">Privacy Policy</a>
+        <a href="./delete-account.html#en">Account &amp; Cloud Data Deletion</a>
+      </div>
+    </div>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li><strong>Multi-Format Reader:</strong> Supports TXT (automatic UTF-8, UTF-16, CP949/EUC-KR detection), EPUB 2/3 (table of contents and optional embedded CSS), and PDF.</li>
+      <li><strong>Offline Text-to-Speech (TTS):</strong> Adjustable playback speed, automatic page turning, and background media notification controls.</li>
+      <li><strong>Foldable &amp; Tablet Two-Page Spread:</strong> Real-time typography, margin, center hinge gap, and light/dark theme controls.</li>
+      <li><strong>Progress Backup &amp; Optional Google Drive Sync:</strong> Local JSON export/import works offline without an account. After passing a neutral age check, eligible users may optionally sync reading positions using their own private Google Drive <code>appDataFolder</code>.</li>
+    </ul>
+
+    <h2>Legal &amp; Support</h2>
+    <ul>
+      <li><a href="./privacy.html#en">Privacy Policy</a></li>
+      <li><a href="./delete-account.html#en">Account &amp; Cloud Data Deletion Instructions</a></li>
+      <li>Support Email: <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a></li>
+    </ul>
+  </section>
+</body>
+</html>
