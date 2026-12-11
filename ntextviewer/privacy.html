@@ -9,7 +9,7 @@
       color-scheme: light dark;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', 'Segoe UI', sans-serif;
       max-width: 820px;
       margin: 0 auto;
       line-height: 1.75;
@@ -115,6 +115,8 @@
       <a href="#ko">한국어</a>
       <span>|</span>
       <a href="#en">English</a>
+      <span>|</span>
+      <a href="#ja">日本語</a>
     </div>
     <div class="nav-group">
       <a href="./">홈 / Home</a>
@@ -265,6 +267,79 @@
     <h2>9. Contact Us</h2>
     <p>If you have any questions about this Privacy Policy or the Application, please contact the Service Provider at:<br>
     Email: <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a></p>
+  </section>
+
+  <hr>
+
+  <section id="ja" lang="ja">
+    <h1>プライバシーポリシー — n text viewer</h1>
+    <div class="meta-box">
+      <strong>アプリ名:</strong> n text viewer<br>
+      <strong>パッケージ名:</strong> <code>com.nugs.ntextviewer</code><br>
+      <strong>開発者 / サービス提供者:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)<br>
+      <strong>施行日:</strong> 2026-12-11
+    </div>
+
+    <p>nugs（以下「サービス提供者」）は、モバイルアプリケーション <strong>n text viewer</strong>（以下「本アプリ」）をご利用いただくユーザーのプライバシー保護を重視しています。本プライバシーポリシーは、端末内および任意のクラウド連携時に情報がどのように取り扱われるかを説明します。</p>
+
+    <h2>1. 個人情報の収集および外部送信</h2>
+    <p><strong>n text viewerは、ユーザーが閲覧する文書ファイルや読書履歴を開発者が運営するサーバーへ収集・送信しません。</strong></p>
+    <ul>
+      <li>基本的な文書閲覧、オフライン音声読み上げ（TTS）、ローカルJSONバックアップ機能は、アカウント登録やログインなしで完全にオフラインで動作します。</li>
+      <li>本アプリで開くTXT・EPUB・PDF文書の内容やファイル一覧は端末内部でのみ処理され、外部へアップロードされることはありません。</li>
+      <li>ユーザーが任意で<strong>Google Driveクラウド同期</strong>を連携した場合に限り、第3項に記載の範囲内でGoogle OAuth認証およびユーザーご自身のGoogle Driveアプリ専用非表示フォルダ（<code>appDataFolder</code>）との通信が行われます。</li>
+      <li>全年齢対象アプリとして広告SDKを含むパーソナライズド広告・行動追跡は一切行わず、Android広告ID（<code>AD_ID</code>）権限をマニフェストから削除して収集・送信を行いません。</li>
+    </ul>
+
+    <h2>2. 端末内のローカル保存データ</h2>
+    <p>基本機能および利便性提供のため、以下のデータは<strong>ユーザーの端末内部ストレージにのみ</strong>保存されます。</p>
+    <ul>
+      <li><strong>表示・読書設定:</strong> 文字サイズ、行間、余白、ライト/ダークテーマ、ページ送り方式などの環境設定</li>
+      <li><strong>読書位置およびライブラリキャッシュ:</strong> 最後に読んだページ・チャプター位置、ページ分割インデックスキャッシュ、ローカルSQLiteジャンル分類データベース</li>
+      <li><strong>ローカルバックアップのエクスポート/インポート:</strong> ユーザーが明示的に選択した場合にのみ、指定されたローカルJSONファイルへ読書位置を書き出しまたは読み込みます。</li>
+      <li><strong>年齢確認および同期設定:</strong> クラウド同期機能へのアクセス時に行われる中立的な年齢確認の結果および自動同期設定が端末内に保存されます。</li>
+    </ul>
+    <p>端末内に保存されたすべてのデータは、端末設定のストレージ/キャッシュ削除または本アプリのアンインストールによっていつでも削除できます。</p>
+
+    <h2>3. 任意のGoogle Driveクラウド同期および中立的年齢確認</h2>
+    <p>複数端末間で読書位置およびアプリ・ビューア設定をバックアップ・同期したいユーザー向けに、任意の<strong>Google Driveクラウド同期</strong>機能を提供しています。</p>
+    <ul>
+      <li><strong>中立的年齢確認（Google Playファミリーポリシー準拠）:</strong> 全年齢対象アプリのポリシーに準拠するため、クラウド同期機能を初めて利用する際に生年と生月を確認します。14歳未満（または居住国の同意年齢未満）のユーザーはGoogleログインおよびクラウド同期が制限され、ローカルJSONファイルによるエクスポート/インポートのみ利用できます。</li>
+      <li><strong>アクセスする情報およびGoogle Drive権限の範囲:</strong>
+        <ul>
+          <li><strong>Googleアカウントプロフィール（表示名およびメールアドレス）:</strong> 連携済みアカウントを同期画面に表示し、ユーザーご自身のGoogle Driveへの認証を行う目的でのみ使用され、開発者サーバーへ送信・保存されません。</li>
+          <li><strong>アプリ専用Driveスコープ（<code>https://www.googleapis.com/auth/drive.appdata</code>）:</strong> ユーザーの個人Driveファイルやフォルダには一切アクセスせず、非表示のアプリ専用領域（<code>appDataFolder</code>）内にのみ読書位置・設定バックアップファイル（<code>n_text_viewer_reading_progress_v1.json</code>）を読み書きします。</li>
+        </ul>
+      </li>
+      <li><strong>保持期間および削除方法:</strong> バックアップデータはユーザーが削除するまでユーザーご自身のGoogle Driveアカウントに保持されます。アプリ内の <code>アプリ設定 → Google Driveクラウド同期 → クラウドバックアップ削除と連携解除</code> または <a href="./delete-account.html#ja">アカウント連携解除・クラウドデータ削除案内ページ</a> からいつでもDriveバックアップを完全削除しOAuthアクセス権を取り消すことができます。</li>
+      <li><strong>Google APIサービスユーザーデータポリシーの遵守:</strong> Google APIから取得した情報の使用および他アプリへの転送は、制限付き使用（Limited Use）要件を含む <a href="https://developers.google.com/terms/api-user-data-policy" target="_blank" rel="noopener noreferrer">Google APIサービスユーザーデータポリシー</a> に準拠します。</li>
+    </ul>
+
+    <h2>4. Android権限の使用目的</h2>
+    <p>本アプリは、ローカル文書の閲覧・音声読み上げ・任意のクラウド同期に必要な範囲でのみ以下の権限を要求します。</p>
+    <ul>
+      <li><strong>ストレージアクセス</strong> (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>): ユーザーが選択したフォルダ内のTXT・EPUB・PDF文書の閲覧およびローカルバックアップJSONの保存/読み込みに使用します。</li>
+      <li><strong>ネットワークアクセス</strong> (<code>INTERNET</code>): 下部バナーおよび任意視聴リワード広告（Google AdMob）の読み込み、ならびに適格ユーザーが任意で連携した場合のGoogle Drive <code>appDataFolder</code> 同期通信に使用します。</li>
+      <li><strong>フォアグラウンドサービスおよび通知</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>): 音声読み上げ（TTS）再生中に画面オフや他アプリ利用時でも連続再生を維持し、通知から再生・一時停止・停止を操作するために使用します。</li>
+      <li><strong>バッテリー最適化の除外</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): ユーザーが設定で明示的に許可した場合にのみ、安定したバックグラウンド読み上げのために使用します。</li>
+    </ul>
+
+    <h2>5. オンデバイス文字認識（Google ML Kit）および広告（Google AdMob）</h2>
+    <p>難読化された一部EPUB文書のジャンル分類精度向上のため、端末内で動作する <strong>Google ML Kit韓国語テキスト認識</strong>（<code>com.google.mlkit:text-recognition-korean</code>）を使用する場合があります。文書テキストは端末内でローカル処理され、開発者サーバーへ送信されません。</p>
+    <p>また、本アプリはGoogle Playファミリー自己認定SDKである <strong>Google AdMob</strong>（<code>google_mobile_ads</code>）を用いて下部バナー広告および任意視聴のリワード広告（視聴完了で24時間バナー非表示、初回閲覧時は3日間広告なし特典を付与）を提供する場合があります。全年齢向けファミリーポリシー準拠のため、<strong>G指定（全年齢）コンテンツ制限</strong>、<strong>子ども向け処理の有効化</strong>、<strong>非パーソナライズド広告専用リクエスト</strong>を強制適用し、広告ID（<code>AD_ID</code>）は使用しません。広告非表示の有効期限タイムスタンプは端末内にのみ保存されます。Googleのデータ取り扱いについては <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Googleプライバシーポリシー</a> および <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google広告テクノロジー</a> をご確認ください。</p>
+
+    <h2>6. 子どものプライバシー</h2>
+    <p>本アプリは14歳未満（または各法域のデジタル同意年齢未満）の子どもから意図的に個人情報を収集せず、中立的年齢確認によって14歳未満ユーザーのGoogleログインおよびクラウド同期を遮断します。</p>
+
+    <h2>7. データセキュリティ</h2>
+    <p>すべての文書データは端末内に留まり、任意のGoogle Drive同期を利用する場合もHTTPS暗号化通信を通じてユーザーご自身の隔離された <code>appDataFolder</code> へのみ送信されます。</p>
+
+    <h2>8. プライバシーポリシーの変更</h2>
+    <p>法令改正や機能追加に応じて本ポリシーを更新する場合、本ページにて改定内容と施行日を告知します。</p>
+
+    <h2>9. お問い合わせ</h2>
+    <p>本プライバシーポリシーまたは本アプリに関するご質問は、以下までご連絡ください。<br>
+    メール: <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a></p>
   </section>
 </body>
 </html>
