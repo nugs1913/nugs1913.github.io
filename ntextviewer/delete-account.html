@@ -9,7 +9,7 @@
       color-scheme: light dark;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', 'Segoe UI', sans-serif;
       max-width: 820px;
       margin: 0 auto;
       line-height: 1.75;
@@ -115,6 +115,8 @@
       <a href="#ko">한국어</a>
       <span>|</span>
       <a href="#en">English</a>
+      <span>|</span>
+      <a href="#ja">日本語</a>
     </div>
     <div class="nav-group">
       <a href="./">홈 / Home</a>
@@ -214,6 +216,52 @@
 
     <h2>3. Contact</h2>
     <p>For assistance with data deletion, contact <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>.</p>
+  </section>
+
+  <hr>
+
+  <section id="ja" lang="ja">
+    <h1>アカウント連携解除およびクラウドデータ削除案内</h1>
+    <div class="meta-box">
+      <strong>アプリ名:</strong> n text viewer<br>
+      <strong>パッケージ名:</strong> <code>com.nugs.ntextviewer</code><br>
+      <strong>開発者 / お問い合わせ:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)
+    </div>
+
+    <p>
+      <strong>n text viewer</strong>は開発者独自のサーバーに会員情報や読書記録を保存しません。
+      任意機能の<strong>Google Driveクラウド同期</strong>をご利用の場合、読書位置およびアプリ設定JSONバックアップはユーザーご自身の
+      Google Driveアプリ専用非表示フォルダ（<code>appDataFolder</code>）にのみ保存されます。
+    </p>
+
+    <h2>1. アプリ内から即時削除する方法（推奨）</h2>
+    <ol>
+      <li><strong>n text viewer</strong> アプリを起動 &rarr; <strong>アプリ設定（App Settings）</strong> を開く</li>
+      <li><strong>バックアップ・復元</strong> &rarr; <strong>Google Driveクラウド同期</strong> を選択</li>
+      <li>下部の <strong>クラウドバックアップ削除と連携解除</strong> ボタンを押して確定</li>
+    </ol>
+    <p>
+      上記を実行すると、Google Drive <code>appDataFolder</code> に保存されたバックアップファイルが完全に削除され、
+      本アプリのGoogle OAuthアクセス権も直ちに解除されます。（端末内のローカル読書記録は別途削除するまで保持されます。）
+    </p>
+
+    <h2>2. アプリを削除した場合にWebから削除・権限取り消しを行う方法</h2>
+    <ol>
+      <li>
+        <strong>Googleアカウントのサードパーティアクセス権を取り消す:</strong>
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>
+        にアクセスし、<strong>n text viewer</strong> を選択してすべてのアクセス権を削除します。
+      </li>
+      <li>
+        <strong>Google Driveの非表示アプリデータを削除する:</strong>
+        <a href="https://drive.google.com/drive/settings" target="_blank" rel="noopener noreferrer">drive.google.com/drive/settings</a>
+        （アプリの管理）から <strong>n text viewer</strong> の <strong>オプション &rarr; 非表示のアプリデータを削除</strong> を選択すると、
+        <code>appDataFolder</code> 内のすべてのバックアップファイルが完全に削除されます。
+      </li>
+    </ol>
+
+    <h2>3. 削除に関するお問い合わせ</h2>
+    <p>データ削除に関してサポートが必要な場合は <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a> までご連絡ください。</p>
   </section>
 </body>
 </html>
