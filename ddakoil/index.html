@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>딱주유 (DDakOil) — 셀프 주유 안전 금액 계산기</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Segoe UI', sans-serif;
+      max-width: 820px;
+      margin: 0 auto;
+      line-height: 1.75;
+      padding: 28px 18px 48px;
+      color: #18181b;
+      background-color: #ffffff;
+    }
+    nav.top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      margin-bottom: 24px;
+      background-color: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    nav.top-nav .nav-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    nav.top-nav a {
+      color: #18181b;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.top-nav a:hover {
+      text-decoration: underline;
+    }
+    .meta-box {
+      padding: 16px 18px;
+      margin: 16px 0 24px;
+      background-color: #fafafa;
+      border: 1px solid #e4e4e7;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin-bottom: 8px;
+      color: #09090b;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+      color: #09090b;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #e4e4e7;
+      margin: 40px 0;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 8px 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: #2563eb;
+    }
+    code {
+      background-color: #f4f4f5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .cta-links a {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid #d4d4d8;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #18181b;
+      background-color: #ffffff;
+    }
+    .cta-links a:hover {
+      background-color: #f4f4f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #e4e4e7;
+        background-color: #09090b;
+      }
+      nav.top-nav, .meta-box {
+        background-color: #18181b;
+        border-color: #27272a;
+      }
+      nav.top-nav a, h1, h2 {
+        color: #fafafa;
+      }
+      hr {
+        border-top-color: #27272a;
+      }
+      code {
+        background-color: #27272a;
+        color: #fafafa;
+      }
+      a {
+        color: #60a5fa;
+      }
+      .cta-links a {
+        background-color: #09090b;
+        border-color: #3f3f46;
+        color: #fafafa;
+      }
+      .cta-links a:hover {
+        background-color: #27272a;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Site and language navigation">
+    <div class="nav-group">
+      <a href="#ko">한국어</a>
+      <span>|</span>
+      <a href="#en">English</a>
+    </div>
+    <div class="nav-group">
+      <a href="./privacy.html">개인정보처리방침 / Privacy</a>
+      <span>·</span>
+      <a href="./terms.html">이용약관 / Terms</a>
+      <span>·</span>
+      <a href="./delete-account.html">데이터 삭제 / Deletion</a>
+    </div>
+  </nav>
+
+  <section id="ko" lang="ko">
+    <h1>딱주유 (DDakOil)</h1>
+    <p><strong>딱주유 (DDakOil)</strong>는 셀프 주유소에서 '가득' 결제 후 부분취소·재승인이 반복되는 불편을 줄이기 위해, 차량 연료통 용량과 현재 잔량(게이지/주행 가능 거리)을 바탕으로 안전한 추천 주유 금액을 계산해 주는 모바일 애플리케이션입니다.</p>
+
+    <div class="meta-box">
+      <strong>앱 이름:</strong> 딱주유 (DDakOil)<br>
+      <strong>패키지명:</strong> <code>com.ddakoil.app</code><br>
+      <strong>개발자 / 문의:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)
+      <div class="cta-links">
+        <a href="./privacy.html">개인정보처리방침</a>
+        <a href="./terms.html">서비스 이용약관</a>
+        <a href="./delete-account.html">데이터 삭제 안내</a>
+      </div>
+    </div>
+
+    <h2>주요 기능</h2>
+    <ul>
+      <li><strong>원탭 안전 주유 금액 계산:</strong> 연료 게이지 눈금 터치 또는 남은 주행 가능 거리 입력만으로 5,000원 / 10,000원 단위의 안전 주유 금액을 즉시 계산합니다.</li>
+      <li><strong>국산·수입 차량 제원 및 오차 보정:</strong> 한국에너지공단 표시연비 참고 데이터 기반 차량 선택, 직접 입력, 주유 후 실제 결과에 따른 유효 탱크 용량 보정 기능을 제공합니다.</li>
+      <li><strong>유종별 유가 자동 기억 및 주유 기록:</strong> 주유소에서 입력한 리터당 가격을 유종별로 자동 저장하고 월별 주유 내역을 관리합니다.</li>
+      <li><strong>개발자 서버 미저장 &amp; 개인 Google Drive 백업:</strong> 모든 데이터는 기기 내부에만 저장되며 개발자 서버로 전송되지 않습니다. 기기 변경에 대비해 사용자가 원할 경우에만 본인 Google Drive 앱 전용 숨김 공간(<code>appDataFolder</code>)에 백업·복원할 수 있습니다.</li>
+    </ul>
+
+    <h2>정책 및 고객 지원</h2>
+    <ul>
+      <li><a href="./privacy.html">개인정보처리방침 (Privacy Policy)</a></li>
+      <li><a href="./terms.html">서비스 이용약관 (Terms of Service)</a></li>
+      <li><a href="./delete-account.html">Google Drive 백업 삭제 및 연동 해제 안내</a></li>
+      <li>문의 이메일: <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h1>DDakOil (딱주유)</h1>
+    <p><strong>DDakOil</strong> is a mobile utility app for self-service gas stations that calculates a safe floor refuel amount (in 5,000 KRW or 10,000 KRW increments) from your vehicle's tank capacity, remaining fuel gauge or range, and fuel price—helping drivers avoid repeated partial payment cancellations.</p>
+
+    <div class="meta-box">
+      <strong>Application:</strong> DDakOil (딱주유)<br>
+      <strong>Package Name:</strong> <code>com.ddakoil.app</code><br>
+      <strong>Developer / Support:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)
+      <div class="cta-links">
+        <a href="./privacy.html#en">Privacy Policy</a>
+        <a href="./terms.html#en">Terms of Service</a>
+        <a href="./delete-account.html#en">Data Deletion</a>
+      </div>
+    </div>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li><strong>Fast Safe-Refuel Calculator:</strong> Tap your fuel gauge segment or enter remaining range to get a conservative refuel recommendation with configurable safety margins.</li>
+      <li><strong>Vehicle Specs &amp; Tank Calibration:</strong> Supports curated vehicle specs (referencing Korea Energy Agency official fuel economy data), custom vehicle profiles, and post-refuel tank calibration.</li>
+      <li><strong>Local Fuel Log &amp; Auto-Saved Prices:</strong> Remembers your last entered fuel price per fuel type and tracks monthly refuel logs on your device.</li>
+      <li><strong>No Developer Server &amp; Optional Personal Google Drive Backup:</strong> Data stays strictly on your device by default. If you choose to connect your Google account, backups are stored exclusively in your own hidden Google Drive <code>appDataFolder</code>.</li>
+    </ul>
+
+    <h2>Legal &amp; Support</h2>
+    <ul>
+      <li><a href="./privacy.html#en">Privacy Policy</a></li>
+      <li><a href="./terms.html#en">Terms of Service</a></li>
+      <li><a href="./delete-account.html#en">Cloud Backup Deletion &amp; Disconnect Guide</a></li>
+      <li>Support Email: <a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a></li>
+    </ul>
+  </section>
+</body>
+</html>
