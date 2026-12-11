@@ -129,7 +129,7 @@
       <strong>앱 이름:</strong> n text viewer<br>
       <strong>패키지명:</strong> <code>com.nugs.ntextviewer</code><br>
       <strong>개발자 / 서비스 제공자:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)<br>
-      <strong>시행일:</strong> 2026-12-10
+      <strong>시행일:</strong> 2026-12-11
     </div>
 
     <p>nugs(이하 "서비스 제공자")는 모바일 애플리케이션 <strong>n text viewer</strong>(이하 "앱") 이용자의 개인정보 보호를 중요하게 생각합니다. 본 개인정보처리방침은 앱이 어떤 정보를 처리하고 기기 내 및 선택형 클라우드 연동 과정에서 어떻게 관리하는지 안내합니다.</p>
@@ -154,13 +154,13 @@
     <p>기기 내에 저장된 모든 앱 데이터는 앱 설정의 캐시/데이터 삭제 또는 앱 제거(언인스톨)를 통해 언제든 즉시 삭제할 수 있습니다.</p>
 
     <h2>3. 선택적 Google Drive 클라우드 동기화 및 중립적 연령 확인</h2>
-    <p>이용자가 원할 경우 여러 기기 간 읽던 위치(진행률)를 백업·동기화할 수 있도록 선택형 <strong>Google Drive 클라우드 동기화</strong> 기능을 제공합니다.</p>
+    <p>이용자가 원할 경우 여러 기기 간 읽던 위치(진행률)와 앱·뷰어 설정을 백업·동기화할 수 있도록 선택형 <strong>Google Drive 클라우드 동기화</strong> 기능을 제공합니다.</p>
     <ul>
       <li><strong>중립적 연령 확인(Google Play 가족 정책 준수):</strong> 모든 연령 이용가 앱 정책을 준수하기 위해, 클라우드 동기화 기능을 처음 사용할 때 출생 연도와 월을 확인합니다. 만 14세 미만(또는 거주 국가 동의 연령 미만) 사용자의 경우 Google Sign-In 및 클라우드 동기화 기능이 제한되며, 로컬 JSON 파일 내보내기/불러오기 기능만 제공됩니다.</li>
       <li><strong>처리되는 정보 및 Google Drive 권한 범위:</strong>
         <ul>
-          <li><strong>Google 계정 이메일 주소:</strong> 연결된 계정 상태를 화면에 표시하고 이용자 본인 Google Drive에 접근 인증을 수행하기 위해서만 사용되며, 개발자 서버로 전송·저장되지 않습니다.</li>
-          <li><strong>Drive 앱 전용 공간 권한(<code>https://www.googleapis.com/auth/drive.appdata</code>):</strong> 이용자의 일반 Google Drive 파일·폴더에는 일절 접근하지 않으며, 오직 숨겨진 앱 전용 공간(<code>appDataFolder</code>)에만 읽던 위치 JSON 백업 파일(<code>n_text_viewer_reading_progress_v1.json</code>)을 저장하고 읽어옵니다.</li>
+          <li><strong>Google 계정 정보(이름 및 이메일 주소):</strong> 연결된 계정 상태를 화면에 표시하고 이용자 본인 Google Drive에 접근 인증을 수행하기 위해서만 사용되며, 개발자 서버로 전송·저장되지 않습니다.</li>
+          <li><strong>Drive 앱 전용 공간 권한(<code>https://www.googleapis.com/auth/drive.appdata</code>):</strong> 이용자의 일반 Google Drive 파일·폴더에는 일절 접근하지 않으며, 숨겨진 앱 전용 공간(<code>appDataFolder</code>)에만 읽던 위치 및 앱·뷰어 설정 JSON 백업 파일(<code>n_text_viewer_reading_progress_v1.json</code>)을 저장하고 읽어옵니다.</li>
         </ul>
       </li>
       <li><strong>보관 기간 및 삭제 방법:</strong> 백업 데이터는 이용자가 삭제할 때까지 이용자 본인의 Google Drive 계정에 보관됩니다. 이용자는 언제든지 앱 내 <code>앱 설정 → 읽기 기록 백업 → Google Drive 클라우드 동기화 → 클라우드 백업 삭제 및 연동 해제</code> 버튼을 누르거나 <a href="./delete-account.html">계정 연동 해제 및 클라우드 데이터 삭제 안내 페이지</a>를 통해 Drive 백업을 영구 삭제하고 Google 계정 연동을 해제할 수 있습니다.</li>
@@ -171,7 +171,7 @@
     <p>앱은 핵심 기능 제공을 위해 Android 운영체제의 다음 권한을 요청할 수 있으며, 명시된 목적 외에는 절대 사용하지 않습니다.</p>
     <ul>
       <li><strong>저장소 접근 권한</strong> (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>): 기기 내 폴더에 있는 TXT, EPUB, PDF 문서 파일을 탐색·열기·추가하고 읽기 기록 백업 파일을 저장/불러오기 위해 사용합니다.</li>
-      <li><strong>인터넷 접근 권한</strong> (<code>INTERNET</code>): 하단 배너 및 선택형 보상형 광고 로드(Google AdMob)와 이용자가 직접 선택한 경우 Google Drive <code>appDataFolder</code> 동기화 통신을 위해 사용합니다.</li>
+      <li><strong>인터넷 접근 권한</strong> (<code>INTERNET</code>): 하단 배너 및 선택형 보상형 광고 로드(Google AdMob)와 이용자가 직접 선택한 경우 Google Drive <code>appDataFolder</code> 읽던 위치·설정 동기화 통신을 위해 사용합니다.</li>
       <li><strong>포그라운드 서비스 및 알림 권한</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>): 이용자가 음성 낭독(TTS) 재생을 시작했을 때, 화면이 꺼지거나 다른 앱을 사용하는 중에도 낭독을 계속 재생하고 상단바 미디어 알림으로 재생·일시정지·중지를 제어하기 위해 사용합니다.</li>
       <li><strong>배터리 최적화 제외 요청</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): 이용자가 직접 설정에서 허용을 선택한 경우에만 백그라운드 읽기 세션 유지를 위해 사용됩니다.</li>
     </ul>
@@ -202,7 +202,7 @@
       <strong>Application:</strong> n text viewer<br>
       <strong>Package Name:</strong> <code>com.nugs.ntextviewer</code><br>
       <strong>Service Provider:</strong> nugs (<a href="mailto:nugs200012@gmail.com">nugs200012@gmail.com</a>)<br>
-      <strong>Effective Date:</strong> 2026-12-10
+      <strong>Effective Date:</strong> 2026-12-11
     </div>
 
     <p>nugs ("Service Provider") built <strong>n text viewer</strong> ("Application") as an offline-first local document reader. This Privacy Policy explains how information is handled on your device and during optional cloud synchronization.</p>
@@ -212,7 +212,7 @@
     <ul>
       <li>Core reading, offline TTS playback, and local JSON backup features work completely offline without requiring an account or login.</li>
       <li>All TXT, EPUB, and PDF documents you open are processed strictly locally on your device and are never uploaded externally.</li>
-      <li>Only if you explicitly opt in to <strong>Optional Google Drive Cloud Sync</strong>, the Application authenticates with Google and stores your reading-progress JSON inside your own private Google Drive <code>appDataFolder</code> as described in Section 3.</li>
+      <li>Only if you explicitly opt in to <strong>Optional Google Drive Cloud Sync</strong>, the Application authenticates with Google and stores your reading-progress and app/reader settings JSON inside your own private Google Drive <code>appDataFolder</code> as described in Section 3.</li>
       <li>As an all-ages application, the Application does not perform personalized or behavioral ad tracking and explicitly removes the Android Advertising ID (<code>AD_ID</code>) permission from its manifest.</li>
     </ul>
 
@@ -227,13 +227,13 @@
     <p>You can delete all locally stored data at any time by clearing the Application's storage in your device settings or uninstalling the Application.</p>
 
     <h2>3. Optional Google Drive Cloud Sync &amp; Neutral Age Verification</h2>
-    <p>If you choose to back up or sync reading positions across devices, the Application provides an optional <strong>Google Drive Cloud Sync</strong> feature.</p>
+    <p>If you choose to back up or sync reading positions and app/reader settings across devices, the Application provides an optional <strong>Google Drive Cloud Sync</strong> feature.</p>
     <ul>
       <li><strong>Neutral Age Verification (Google Play Families Policy Compliance):</strong> To comply with Google Play Families Policy for mixed-audience apps, the Application prompts for your birth year and month before enabling Google Sign-In. Users under 14 (or the applicable digital consent age) are restricted from linking a Google account or using cloud sync, and may continue using local JSON export/import instead.</li>
       <li><strong>Data Accessed &amp; Drive Scope:</strong>
         <ul>
-          <li><strong>Google Account Email:</strong> Used solely to display the signed-in account in the sync sheet and authenticate requests to your own Google Drive. No account details are sent to or stored on developer-operated servers.</li>
-          <li><strong>App-Specific Drive Scope (<code>https://www.googleapis.com/auth/drive.appdata</code>):</strong> The Application cannot access your personal Google Drive files or folders. It only reads and writes the reading progress backup file (<code>n_text_viewer_reading_progress_v1.json</code>) inside the hidden app-specific <code>appDataFolder</code>.</li>
+          <li><strong>Google Account Profile (Display Name &amp; Email Address):</strong> Used solely to display the signed-in account in the sync sheet and authenticate requests to your own Google Drive. No account details are sent to or stored on developer-operated servers.</li>
+          <li><strong>App-Specific Drive Scope (<code>https://www.googleapis.com/auth/drive.appdata</code>):</strong> The Application cannot access your personal Google Drive files or folders. It only reads and writes the reading progress and settings backup file (<code>n_text_viewer_reading_progress_v1.json</code>) inside the hidden app-specific <code>appDataFolder</code>.</li>
         </ul>
       </li>
       <li><strong>Retention &amp; Deletion:</strong> Backups remain in your private Google Drive <code>appDataFolder</code> until you delete them. You may permanently delete your cloud backup and revoke OAuth access at any time via <em>App Settings &rarr; Reading Progress Backup &rarr; Google Drive Cloud Sync &rarr; Delete Cloud Backup &amp; Disconnect</em>, or by following the instructions on our <a href="./delete-account.html#en">Account &amp; Cloud Data Deletion page</a>.</li>
@@ -244,7 +244,7 @@
     <p>The Application requests only the permissions required for local document reading, optional audio playback continuity, and optional Drive sync:</p>
     <ul>
       <li><strong>Storage Access</strong> (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>): Used solely to browse user-selected folders, open TXT/EPUB/PDF documents, and save or restore local reading progress backup files.</li>
-      <li><strong>Network Access</strong> (<code>INTERNET</code>): Used to load Google AdMob banner/opt-in rewarded ads and, when explicitly connected by eligible users, sync reading progress with your Google Drive <code>appDataFolder</code>.</li>
+      <li><strong>Network Access</strong> (<code>INTERNET</code>): Used to load Google AdMob banner/opt-in rewarded ads and, when explicitly connected by eligible users, sync reading progress and app settings with your Google Drive <code>appDataFolder</code>.</li>
       <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>POST_NOTIFICATIONS</code>): Used strictly when you start Text-to-Speech (TTS) audio reading, allowing continuous background playback and media notification controls (pause/resume/stop).</li>
       <li><strong>Battery Optimization Exemption</strong> (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>): Requested only if you explicitly choose to grant it in settings for uninterrupted background reading sessions.</li>
     </ul>
@@ -257,7 +257,7 @@
     <p>The Application does not knowingly collect any personal information from children under 14 (or the applicable age of digital consent in your jurisdiction), and enforces a neutral age gate to block under-14 users from Google Sign-In and cloud sync.</p>
 
     <h2>7. Security</h2>
-    <p>Your documents stay strictly on your device. When optional Google Drive sync is used, reading-progress JSON snapshots are transmitted over HTTPS solely to your own isolated Google Drive <code>appDataFolder</code>.</p>
+    <p>Your documents stay strictly on your device. When optional Google Drive sync is used, reading-progress and settings JSON snapshots are transmitted over HTTPS solely to your own isolated Google Drive <code>appDataFolder</code>.</p>
 
     <h2>8. Changes to This Privacy Policy</h2>
     <p>This Privacy Policy may be updated from time to time. Any updates will be posted on this page with a revised effective date.</p>
